@@ -1,0 +1,30 @@
+{
+  "manifest_version": 1,
+  "name": "Neon",
+  "slug": "nexus-neon",
+  "version": "1.0.0",
+  "author": "ResofireV2",
+  "description": "Acid green on near-black. Single hue. Monospace. Zero border-radius.",
+  "homepage": "https://github.com/ResofireV2/nexus-theme-neon",
+  "categories": ["dark", "bold", "minimal"],
+  "variables": {
+    "--bg":        "#060609",
+    "--s1":        "#0a0a10",
+    "--s2":        "#0e0e15",
+    "--s3":        "#12121a",
+    "--b1":        "rgba(0,255,163,0.05)",
+    "--b2":        "rgba(0,255,163,0.10)",
+    "--b3":        "rgba(0,255,163,0.16)",
+    "--t1":        "#00ffa3",
+    "--t2":        "rgba(0,255,163,0.75)",
+    "--t3":        "rgba(0,255,163,0.50)",
+    "--t4":        "rgba(0,255,163,0.30)",
+    "--t5":        "rgba(0,255,163,0.18)",
+    "--ac":        "#00ffa3",
+    "--ac-on":     "#060609",
+    "--ac-bg":     "rgba(0,255,163,0.08)",
+    "--ac-border": "rgba(0,255,163,0.20)",
+    "--ac-text":   "#00ffa3",
+    "--av-radius": "0%"
+  }
+}
